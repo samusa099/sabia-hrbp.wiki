@@ -1,6 +1,8 @@
 # Sabia HRBP Recovery
 
-![Project cover](../assets/sabia-hrbp-cover.png)
+![Project cover](
+<img width="1672" height="941" alt="smartwatch_manufacturing_analytics_project_overvie" src="https://github.com/user-attachments/assets/89c672b0-3214-4af2-8683-61ba207c6f49" />
+)
 
 **Repository:** [samusa099/sabia-hrbp](https://github.com/samusa099/sabia-hrbp)
 
