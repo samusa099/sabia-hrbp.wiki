@@ -27,7 +27,7 @@ The central role is a **Lead HR Business Partner who also acts as Head of HR / A
 
 ## Author
 
-**Siam Ahmad Musa**  
+**Musa**  
 HRBP | HR & Data Analytics Practitioner
 
 > Business improvement through systems, not system building alone.
